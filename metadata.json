@@ -1,0 +1,6 @@
+{
+  "name": "Vighnaharta Dental Care",
+  "description": "Premium, advanced dental care by DR. Diya at Vighnaharta Advanced Dental Care in Jalna, Maharashtra. Painless dental treatment, aligners, implants, and oral surgery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

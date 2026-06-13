@@ -1,0 +1,2597 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vighnaharta Advanced Dental Care | Best Dentist in Jalna</title>
+    <!-- Inline high-contrast dental SVG favicon for self-contained 404-free tab rendering -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦷%3C/text%3E%3C/svg%3E">
+    
+    <!-- SEO, Google Search & OpenGraph Social Meta Tags -->
+    <meta name="description" content="Premium, advanced dental care directed by Dr. Diya at Vighnaharta Advanced Dental Care in Jalna. Specializing in painless dental treatments, dental implants, laser dentistry, and customized alignments." />
+    <meta name="keywords" content="Vighnaharta Dental Care, Dentist in Jalna, Dr. Diya, Painless Dentist, Teeth Whitening Jalna, Best Dentist, Advanced Dental Care, Aligners Jalna, Root Canal, Kids Dental Care" />
+    <meta name="author" content="Dr. Diya" />
+    <meta property="og:title" content="Vighnaharta Advanced Dental Care | Best Dentist in Jalna" />
+    <meta property="og:description" content="Experience premium painless dental care directed by Jalna's leading specialist. Transforming smiles with gentle clinical masterwork." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1000&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vighnaharta Advanced Dental Care | Best Dentist in Jalna" />
+    <meta name="twitter:description" content="Experience premium painless dental care directed by Jalna's leading specialist." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1000&q=80" />
+
+    <!-- Google Fonts: Plus Jakarta Sans for structural geometric headers, Playfair Display for editorial touches -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+      /* --- CSS CUSTOM REFERENCE DESIGN VARIABLES --- */
+      :root {
+        --primary-bg:       #EBF2F6;        /* Soft pale grayish-blue tint from reference */
+        --secondary-bg:     #FFFFFF;        /* Pure white for page alternation */
+        --card-bg:          #FFFFFF;        /* Pristine cards */
+        --navy:             #0F1E36;        /* Deep navy/slate for title blocks and navigation */
+        --accent-blue:      #3474F2;        /* Vibrant clinic blue */
+        --accent-pink:      #FBECE8;        /* Soft pastel peach/pink background */
+        --btn-warm:         #FDEBE6;        /* Warm peach/pink button background from mockup */
+        --text-dark:        #0F1E36;        /* Brand dark */
+        --text-gray:        #596A7F;        /* Muted gray-blue description */
+        --text-light:       #8E9CAE;        /* Subtle tracking metadata labels */
+        --border:           #E1EAF0;        /* Fine modern borders */
+        --shadow-sm:        0 4px 14px rgba(15, 30, 54, 0.03);
+        --shadow-md:        0 12px 36px rgba(15, 30, 54, 0.06);
+        --shadow-lg:        0 30px 65px rgba(15, 30, 54, 0.1);
+        --transition:       all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      /* --- RESET & BASIC STYLING --- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px; /* Navbar height */
+      }
+
+      body {
+        background-color: var(--primary-bg);
+        color: var(--text-dark);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 400;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        color: var(--navy);
+        line-height: 1.2;
+        font-weight: 700;
+      }
+
+      .editorial-title {
+        font-family: 'Playfair Display', serif;
+        font-weight: 700;
+        font-style: italic;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        transition: var(--transition);
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      button, input, select, textarea {
+        font-family: inherit;
+        outline: none;
+        transition: var(--transition);
+      }
+
+      .section-container {
+        max-width: 1240px;
+        margin: 0 auto;
+        width: 100%;
+        padding: 0 40px;
+      }
+
+      /* --- ANIMATION HELPER CLASSES (Intersection Observer) --- */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Delay utilities for staggered card load */
+      .delay-100 { transition-delay: 100ms; }
+      .delay-200 { transition-delay: 200ms; }
+      .delay-300 { transition-delay: 300ms; }
+      .delay-400 { transition-delay: 400ms; }
+      .delay-500 { transition-delay: 500ms; }
+
+      /* --- SECTION 1: HEADER & NAVBAR --- */
+      #navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        z-index: 9999;
+        background: rgba(235, 242, 246, 0.9); /* matches body tint */
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 60px;
+        transition: var(--transition);
+      }
+
+      #navbar.scrolled {
+        background: rgba(255, 255, 255, 0.95);
+        box-shadow: var(--shadow-sm);
+        height: 70px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .logo-text {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 22px;
+        font-weight: 800;
+        color: var(--navy);
+        letter-spacing: -0.5px;
+      }
+
+      .logo-text span {
+        color: var(--accent-blue);
+        font-weight: 500;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+        gap: 36px;
+      }
+
+      .nav-link {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--navy);
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        position: relative;
+        padding: 6px 0;
+      }
+
+      .nav-link:hover {
+        color: var(--accent-blue);
+      }
+
+      .nav-link.active {
+        color: var(--accent-blue);
+      }
+
+      .nav-link.active::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: var(--accent-blue);
+        border-radius: 2px;
+      }
+
+      .navbar-right {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .phone-block {
+        text-align: right;
+        margin-right: 12px;
+      }
+
+      .phone-label {
+        font-size: 8px;
+        font-weight: 800;
+        color: var(--text-light);
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        display: block;
+        line-height: 1;
+        margin-bottom: 3px;
+      }
+
+      .phone-num {
+        font-size: 14px;
+        font-weight: 800;
+        color: var(--navy);
+      }
+
+      .phone-icon-btn {
+        width: 44px;
+        height: 44px;
+        background-color: #FFFFFF;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: var(--shadow-sm);
+        color: var(--navy);
+        transition: var(--transition);
+      }
+
+      .phone-icon-btn:hover {
+        background-color: var(--accent-blue);
+        color: #FFFFFF;
+        transform: translateY(-2px);
+      }
+
+      /* --- SECTION 2: HERO SECTION --- */
+      #home {
+        min-height: 100vh;
+        position: relative;
+        padding: 130px 0 80px;
+        background-color: var(--primary-bg);
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 0.95fr 1.1fr 0.95fr;
+        gap: 30px;
+        align-items: center;
+        width: 100%;
+        position: relative;
+      }
+
+      /* Hero Left */
+      .hero-left-col {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        z-index: 5;
+      }
+
+      .tilted-polaroid-left {
+        background: #FFFFFF;
+        padding: 12px 12px 24px 12px;
+        border-radius: 12px;
+        box-shadow: var(--shadow-md);
+        transform: rotate(-6deg);
+        transition: var(--transition);
+        max-width: 200px;
+        align-self: flex-start;
+      }
+
+      .tilted-polaroid-left img {
+        border-radius: 8px;
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+      }
+
+      .tilted-polaroid-left:hover {
+        transform: rotate(-3deg) translateY(-8px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      .hero-text-block {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-desc {
+        color: var(--text-gray);
+        font-size: 14.5px;
+        line-height: 1.7;
+        margin-bottom: 24px;
+        max-width: 270px;
+      }
+
+      .btn-peach-warm {
+        background-color: var(--btn-warm);
+        color: var(--navy);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        padding: 16px 36px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(15, 30, 54, 0.04);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: var(--transition);
+      }
+
+      .btn-peach-warm:hover {
+        background-color: var(--accent-pink);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 24px rgba(15, 30, 54, 0.08);
+      }
+
+      /* Hero Center (The Circle Peak Cutout Showcase) */
+      .hero-center-col {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        z-index: 2;
+      }
+
+      .doctor-circle-container {
+        position: relative;
+        width: 380px;
+        height: 380px;
+        border-radius: 50%;
+        background-color: var(--accent-pink);
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        box-shadow: var(--shadow-md);
+      }
+
+      .doctor-circle-container img {
+        width: 90%;
+        height: 115%; /* breaks out of top bounds cleanly */
+        object-fit: contain;
+        position: absolute;
+        bottom: 0;
+        z-index: 4;
+      }
+
+      /* Curve Watch Video Floating Badge */
+      .floating-video-badge {
+        position: absolute;
+        top: -10px;
+        left: -30px;
+        width: 100px;
+        height: 100px;
+        z-index: 10;
+        cursor: pointer;
+        animation: rotateBadge 12s linear infinite;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      @keyframes rotateBadge {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .floating-video-badge svg {
+        width: 100%;
+        height: 100%;
+      }
+
+      .video-center-play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 44px;
+        height: 44px;
+        background-color: #FFFFFF;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: var(--shadow-md);
+        z-index: 11;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .video-center-play:hover {
+        transform: translate(-50%, -50%) scale(1.1);
+        background-color: var(--accent-pink);
+      }
+
+      .video-center-play span {
+        margin-left: 3px;
+        font-size: 14px;
+        color: var(--navy);
+      }
+
+      /* Hero Right */
+      .hero-right-col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 40px;
+        z-index: 5;
+      }
+
+      .degrees-badge {
+        background-color: #FFFFFF;
+        padding: 16px;
+        border-radius: 12px;
+        box-shadow: var(--shadow-md);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        max-width: 250px;
+        align-self: flex-end;
+        border: 1px solid var(--border);
+      }
+
+      .degrees-title {
+        font-size: 10px;
+        font-weight: 800;
+        color: var(--text-light);
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+      }
+
+      .degrees-desc {
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      .degree-years {
+        align-self: flex-start;
+        font-size: 9px;
+        font-weight: 800;
+        color: var(--accent-blue);
+        background-color: rgba(52, 116, 242, 0.08);
+        padding: 4px 10px;
+        border-radius: 20px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        margin-top: 4px;
+      }
+
+      .tilted-polaroid-right {
+        background: #FFFFFF;
+        padding: 12px 12px 24px 12px;
+        border-radius: 12px;
+        box-shadow: var(--shadow-md);
+        transform: rotate(6deg);
+        transition: var(--transition);
+        max-width: 200px;
+        align-self: flex-end;
+      }
+
+      .tilted-polaroid-right img {
+        border-radius: 8px;
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+      }
+
+      .tilted-polaroid-right:hover {
+        transform: rotate(3deg) translateY(-8px);
+        box-shadow: var(--shadow-lg);
+      }
+
+      /* Absolute Title elements placed in center grid behind images */
+      .absolute-hero-titles {
+        position: absolute;
+        top: 25%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        z-index: 1;
+        width: 100%;
+        opacity: 0.85;
+      }
+
+      .absolute-back-title {
+        font-size: 130px;
+        font-weight: 900;
+        color: transparent;
+        -webkit-text-stroke: 1.5px rgba(15, 30, 54, 0.04);
+        letter-spacing: -2px;
+        line-height: 0.9;
+        text-align: center;
+        max-width: 1100px;
+        text-transform: uppercase;
+      }
+
+      .absolute-subtitle-decor {
+        font-size: 10px;
+        font-weight: 800;
+        color: rgba(52, 116, 242, 0.12);
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+      }
+
+      /* Core prominent typography layout at the top of hero container */
+      .hero-title-block {
+        text-align: center;
+        margin-bottom: 54px;
+        position: relative;
+        z-index: 10;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-supertitle {
+        font-size: 12px;
+        font-weight: 800;
+        color: var(--accent-blue);
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+        display: block;
+      }
+
+      .hero-title {
+        font-size: 56px;
+        font-weight: 800;
+        color: var(--navy);
+        line-height: 1.1;
+        letter-spacing: -1.5px;
+      }
+
+      @media (max-width: 768px) {
+        .hero-title-block {
+          margin-bottom: 30px;
+        }
+        .hero-title {
+          font-size: 38px;
+        }
+        .hero-supertitle {
+          font-size: 11px;
+          letter-spacing: 3px;
+        }
+      }
+
+      /* --- SECTION 3: MINIMAL STATS BAR --- */
+      #stats-bar {
+        background-color: var(--secondary-bg);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+        padding: 50px 0;
+        position: relative;
+        z-index: 10;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .stat-item {
+        text-align: center;
+        padding: 0 10px;
+        position: relative;
+      }
+
+      .stat-item:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        right: 0;
+        top: 10%;
+        height: 80%;
+        width: 1px;
+        background-color: var(--border);
+      }
+
+      .stat-number {
+        font-size: 38px;
+        font-weight: 800;
+        color: var(--navy);
+        line-height: 1.1;
+        margin-bottom: 6px;
+      }
+
+      .stat-label {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--text-gray);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+
+      /* --- SECTION 4: ASYMMETRICAL SERVICES FLOW --- */
+      #services {
+        background-color: var(--secondary-bg);
+        padding: 120px 0;
+      }
+
+      .services-flow-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-bottom: 80px;
+      }
+
+      .services-header-left {
+        max-width: 500px;
+      }
+
+      .services-super {
+        font-size: 11px;
+        font-weight: 800;
+        color: var(--text-light);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        display: block;
+        margin-bottom: 15px;
+      }
+
+      .services-title {
+        font-size: 42px;
+        font-weight: 800;
+        color: var(--navy);
+        line-height: 1.15;
+      }
+
+      .view-all-link {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--navy);
+        border-bottom: 2px solid var(--navy);
+        padding-bottom: 4px;
+        display: inline-block;
+      }
+
+      .view-all-link:hover {
+        color: var(--accent-blue);
+        border-color: var(--accent-blue);
+      }
+
+      /* Split asymmetric columns */
+      .services-asym-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+      }
+
+      .service-column {
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+      }
+
+      /* Shift down the right column for asymmetric balance! */
+      .column-shifted {
+        margin-top: 100px;
+      }
+
+      .service-asym-card {
+        background: transparent;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+
+      .card-image-wrap {
+        border-radius: 12px;
+        overflow: hidden;
+        margin-bottom: 24px;
+        height: 380px;
+        position: relative;
+        box-shadow: var(--shadow-sm);
+        transition: var(--transition);
+      }
+
+      .card-image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: var(--transition);
+      }
+
+      .service-asym-card:hover .card-image-wrap img {
+        transform: scale(1.05);
+      }
+
+      .service-asym-card:hover .card-image-wrap {
+        box-shadow: var(--shadow-lg);
+      }
+
+      /* The numeric slider indicators in margins - pure mockup signature! */
+      .slide-num-tracker {
+        position: absolute;
+        left: -35px;
+        top: 50%;
+        transform: translateY(-50%) rotate(-90deg);
+        font-size: 10px;
+        font-weight: 800;
+        color: var(--text-light);
+        letter-spacing: 2px;
+        pointer-events: none;
+      }
+
+      .service-card-body {
+        padding-left: 10px;
+      }
+
+      .service-card-title {
+        font-size: 22px;
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 10px;
+      }
+
+      .service-card-desc {
+        font-size: 14px;
+        color: var(--text-gray);
+        line-height: 1.6;
+        max-width: 440px;
+      }
+
+      /* --- SECTION 5: "THE DOWNTOWN DENTIST" --- */
+      #about {
+        background-color: var(--primary-bg); /* Alternating to mockup canvas tint */
+        padding: 120px 0;
+      }
+
+      .about-split {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 80px;
+        align-items: center;
+      }
+
+      .about-left-image-card {
+        position: relative;
+        display: flex;
+        justify-content: center;
+      }
+
+      /* Pill-shaped tall rounded border container */
+      .pill-doctor-frame {
+        width: 100%;
+        max-width: 420px;
+        height: 520px;
+        border-radius: 210px; /* high border radius for capsule pill look */
+        overflow: hidden;
+        border: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+        background-color: var(--accent-pink);
+      }
+
+      .pill-doctor-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .doctor-floating-tag {
+        position: absolute;
+        bottom: 30px;
+        right: 0px;
+        background-color: #FFFFFF;
+        padding: 16px 24px;
+        border-radius: 12px;
+        box-shadow: var(--shadow-md);
+        border: 1px solid var(--border);
+        text-align: left;
+      }
+
+      .floating-tag-navy {
+        font-size: 14px;
+        font-weight: 800;
+        color: var(--navy);
+        display: block;
+      }
+
+      .floating-tag-sub {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--accent-blue);
+      }
+
+      .about-right-statement {
+        text-align: left;
+      }
+
+      .statement-label {
+        font-size: 10px;
+        font-weight: 800;
+        color: var(--text-light);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        display: block;
+        margin-bottom: 20px;
+      }
+
+      .statement-h2 {
+        font-size: 40px;
+        font-weight: 800;
+        color: var(--navy);
+        line-height: 1.2;
+        margin-bottom: 30px;
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+      }
+
+      .statement-details {
+        margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .statement-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 16px;
+      }
+
+      .statement-stat {
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--navy);
+        min-width: 80px;
+      }
+
+      .statement-text {
+        font-size: 14px;
+        color: var(--text-gray);
+        line-height: 1.5;
+      }
+
+      .btn-blue-outline {
+        border: 2px solid var(--navy);
+        color: var(--navy);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        padding: 16px 36px;
+        border-radius: 10px;
+        display: inline-block;
+      }
+
+      .btn-blue-outline:hover {
+        background-color: var(--navy);
+        color: #FFFFFF;
+        transform: translateY(-2px);
+      }
+
+      /* --- SECTION 6: WHY TAKE DENTAL SERVICE --- */
+      #why-us {
+        background-color: var(--secondary-bg);
+        padding: 120px 0;
+      }
+
+      .why-split {
+        display: grid;
+        grid-template-columns: 1fr 1.12fr;
+        gap: 80px;
+        align-items: center;
+      }
+
+      .why-left-content {
+        text-align: left;
+      }
+
+      .why-left-content h2 {
+        font-size: 38px;
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 30px;
+      }
+
+      .why-checklist {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .why-checklist-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .checkmark-circle {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: var(--accent-pink);
+        color: #0F1E36;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: bold;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      .checklist-text-wrap {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .checklist-title {
+        font-size: 16px;
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 4px;
+      }
+
+      .checklist-desc {
+        font-size: 13.5px;
+        color: var(--text-gray);
+        line-height: 1.5;
+        max-width: 445px;
+      }
+
+      .why-right-image {
+        position: relative;
+        border-radius: 16px;
+        overflow: hidden;
+        height: 480px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      .why-right-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* Absolute floating client count bubble */
+      .why-floating-feedback-card {
+        position: absolute;
+        bottom: 24px;
+        left: 24px;
+        background: #FFFFFF;
+        border-radius: 12px;
+        padding: 16px 20px;
+        box-shadow: var(--shadow-md);
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        max-width: 280px;
+      }
+
+      .why-avatar-group {
+        display: flex;
+      }
+
+      .why-avatar {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: 2px solid #FFFFFF;
+        background-color: var(--text-light);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: bold;
+        color: #FFFFFF;
+        margin-right: -10px;
+      }
+
+      .why-feedback-txt {
+        font-size: 11.5px;
+        font-weight: 700;
+        color: var(--navy);
+        line-height: 1.3;
+      }
+
+      /* --- SECTION 7: GREAT TREATMENT BANNER --- */
+      #banner-smile {
+        background-color: var(--primary-bg);
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .banner-heading-block {
+        max-width: 700px;
+        margin: 0 auto 40px;
+      }
+
+      .banner-heading-block h2 {
+        font-size: 34px;
+        font-weight: 800;
+        color: var(--navy);
+        line-height: 1.15;
+      }
+
+      .banner-image-container {
+        height: 380px;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: var(--shadow-md);
+        max-width: 1080px;
+        margin: 0 auto;
+      }
+
+      .banner-image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 30%;
+      }
+
+      /* --- SECTION 8: PATIENT FEEDBACK REVIEWS --- */
+      #reviews {
+        background-color: var(--secondary-bg);
+        padding: 120px 0;
+      }
+
+      .reviews-centered-header {
+        text-align: center;
+        max-width: 600px;
+        margin: 0 auto 60px;
+      }
+
+      .reviews-centered-header h2 {
+        font-size: 38px;
+        font-weight: 800;
+        color: var(--navy);
+      }
+
+      .citation-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+      }
+
+      .citation-card {
+        background: #FFFFFF;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 40px;
+        box-shadow: var(--shadow-sm);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+        transition: var(--transition);
+      }
+
+      .citation-card:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-lg);
+        border-color: var(--accent-pink);
+      }
+
+      /* Quotes markup element */
+      .quote-svg {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        color: var(--accent-pink);
+        opacity: 0.8;
+      }
+
+      .review-quote {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 14.5px;
+        color: var(--text-gray);
+        line-height: 1.7;
+        margin-bottom: 30px;
+        font-style: italic;
+      }
+
+      .review-divider {
+        height: 1px;
+        background-color: var(--border);
+        margin-bottom: 24px;
+      }
+
+      .citation-footer {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+
+      .citation-avatar {
+        width: 44px;
+        height: 44px;
+        background-color: var(--navy);
+        color: #FFFFFF;
+        border-radius: 50%;
+        font-size: 16px;
+        font-weight: 800;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .citation-meta h4 {
+        font-size: 14px;
+        font-weight: 800;
+        color: var(--navy);
+      }
+
+      .citation-meta span {
+        font-size: 10px;
+        font-weight: 700;
+        color: var(--text-light);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      /* --- SECTION 9: FOOTER --- */
+      #footer {
+        background-color: #070F1A; /* Extremely clean deep cosmic navy */
+        color: #FFFFFF;
+        padding: 0;
+      }
+
+      /* CTA Invitation Block inside top Footer - Mockup "Visit my chamber" pattern! */
+      .footer-invite-strip {
+        background-color: var(--accent-pink);
+        padding: 30px 0;
+        border-bottom: 1px solid var(--border);
+        text-align: center;
+      }
+
+      .footer-invite-strip-link {
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+        font-weight: 700;
+        font-style: italic;
+        color: var(--navy);
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .footer-invite-strip-link span {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 800;
+        font-style: normal;
+        background-color: var(--navy);
+        color: #FFFFFF;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        transition: var(--transition);
+      }
+
+      .footer-invite-strip:hover span {
+        transform: translateX(6px);
+        background-color: var(--accent-blue);
+      }
+
+      .footer-main-layout {
+        padding: 80px 0 40px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1.3fr 1.3fr;
+        gap: 60px;
+      }
+
+      .footer-col {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-logo {
+        font-size: 22px;
+        font-weight: 800;
+        color: #FFFFFF;
+        margin-bottom: 16px;
+      }
+
+      .footer-logo span {
+        color: var(--accent-blue);
+      }
+
+      .footer-desc {
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 13.5px;
+        line-height: 1.7;
+        margin-bottom: 24px;
+        max-width: 320px;
+      }
+
+      .footer-socials {
+        display: flex;
+        gap: 12px;
+      }
+
+      .social-circle {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.05);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        transition: var(--transition);
+      }
+
+      .social-circle:hover {
+        background-color: var(--accent-blue);
+        color: #FFFFFF;
+      }
+
+      .footer-col h3 {
+        color: #FFFFFF;
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 24px;
+      }
+
+      .footer-branch-card {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .branch-name {
+        font-size: 14px;
+        font-weight: 800;
+        color: #FFFFFF;
+      }
+
+      .branch-address {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.5);
+        line-height: 1.5;
+        margin-bottom: 4px;
+      }
+
+      .branch-meta {
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--accent-blue);
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+
+      .footer-bottom-row {
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+        margin-top: 60px;
+        padding-top: 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .copyright-text {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.35);
+        font-weight: 500;
+      }
+
+      .footer-credit {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.35);
+        font-weight: 500;
+      }
+
+      /* --- FLOATING ELEMENTS --- */
+      .whatsapp-btn {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        width: 50px;
+        height: 50px;
+        background-color: #25D366;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+        z-index: 999;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .whatsapp-btn:hover {
+        transform: scale(1.08) translateY(-2px);
+      }
+
+      .whatsapp-btn svg {
+        width: 24px;
+        height: 24px;
+        fill: #FFFFFF;
+      }
+
+      .back-to-top {
+        position: fixed;
+        bottom: 86px;
+        right: 24px;
+        width: 44px;
+        height: 44px;
+        background-color: var(--navy);
+        color: #FFFFFF;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        cursor: pointer;
+        z-index: 998;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+      }
+
+      .back-to-top.visible {
+        opacity: 0.9;
+        visibility: visible;
+      }
+
+      .back-to-top:hover {
+        background-color: var(--accent-blue);
+        transform: translateY(-2px);
+        opacity: 1;
+      }
+
+      /* --- oral health comprehensive service cloud --- */
+      .all-services-tagcloud {
+        margin-top: 100px;
+        text-align: center;
+        padding: 40px 24px;
+        background-color: var(--primary-bg);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+      }
+      .services-tags-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        max-width: 960px;
+        margin: 0 auto;
+      }
+      .service-tag {
+        background-color: #FFFFFF;
+        color: var(--navy);
+        font-size: 13px;
+        font-weight: 700;
+        padding: 8px 18px;
+        border-radius: 30px;
+        border: 1px solid var(--border);
+        box-shadow: 0 2px 6px rgba(15, 30, 54, 0.03);
+        transition: var(--transition);
+        white-space: nowrap;
+      }
+      .service-tag:hover {
+        background-color: var(--navy);
+        color: #FFFFFF;
+        transform: translateY(-2px);
+        border-color: var(--navy);
+        box-shadow: var(--shadow-md);
+      }
+
+
+      /* --- RESPONSIVE STYLING (Breakpoints) --- */
+      @media (max-width: 1100px) {
+        #navbar {
+          padding: 0 30px;
+        }
+
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 60px;
+        }
+
+        .hero-left-col {
+          order: 2;
+          align-items: center;
+          text-align: center;
+        }
+
+        .tilted-polaroid-left {
+          align-self: center;
+        }
+
+        .hero-text-block {
+          align-items: center;
+        }
+
+        .hero-center-col {
+          order: 1;
+        }
+
+        .hero-right-col {
+          order: 3;
+          align-items: center;
+        }
+
+        .degrees-badge {
+          align-self: center;
+        }
+
+        .tilted-polaroid-right {
+          align-self: center;
+        }
+
+        .absolute-hero-titles {
+          display: none; /* remove background floating titles on compact layouts */
+        }
+
+        .stats-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 30px;
+        }
+
+        .stat-item:nth-child(2)::after {
+          display: none;
+        }
+
+        .services-asym-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .column-shifted {
+          margin-top: 0;
+        }
+
+        .service-column {
+          gap: 40px;
+        }
+
+        .about-split {
+          grid-template-columns: 1fr;
+          gap: 50px;
+        }
+
+        .why-split {
+          grid-template-columns: 1fr;
+          gap: 50px;
+        }
+
+        .citation-grid {
+          grid-template-columns: 1fr;
+          gap: 24px;
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .footer-col:first-child {
+          grid-column: span 2;
+        }
+      }
+
+      @media (max-width: 768px) {
+        #navbar {
+          padding: 0 20px;
+        }
+
+        .nav-menu, .phone-block {
+          display: none; /* simple, minimal navbar on micro layouts directly */
+        }
+
+        .doctor-circle-container {
+          width: 290px;
+          height: 290px;
+        }
+
+        .doctor-circle-container img {
+          height: 120%;
+        }
+
+        .floating-video-badge {
+          left: -10px;
+          width: 80px;
+          height: 80px;
+        }
+
+        .services-flow-header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 20px;
+        }
+
+        .services-title {
+          font-size: 32px;
+        }
+
+        .statement-h2 {
+          font-size: 32px;
+        }
+
+        .why-right-image {
+          height: 340px;
+        }
+
+        .barrier-image-container {
+          height: 240px;
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .footer-col:first-child {
+          grid-column: span 1;
+        }
+
+        .footer-bottom-row {
+          flex-direction: column;
+          gap: 12px;
+          text-align: center;
+        }
+      }
+
+      /* --- SECTION: APPOINTMENT BOOKING WIZARD --- */
+      #appointment {
+        background-color: var(--secondary-bg);
+        padding: 120px 0;
+        position: relative;
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .booking-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .booking-info-block {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .booking-info-block h2 {
+        font-size: 42px;
+        font-weight: 800;
+        color: var(--navy);
+        line-height: 1.1;
+        letter-spacing: -1.5px;
+        margin-bottom: 24px;
+      }
+
+      .booking-info-block p {
+        font-size: 15px;
+        color: var(--text-gray);
+        line-height: 1.6;
+        margin-bottom: 36px;
+      }
+
+      .booking-highlights {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 10px;
+      }
+
+      .booking-highlight-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .booking-highlight-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: var(--accent-pink);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent-blue);
+        font-weight: bold;
+        font-size: 14px;
+        flex-shrink: 0;
+      }
+
+      .booking-highlight-text h4 {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--navy);
+        margin-bottom: 4px;
+      }
+
+      .booking-highlight-text p {
+        font-size: 12.5px;
+        color: var(--text-gray);
+        line-height: 1.4;
+        margin-bottom: 0;
+      }
+
+      .booking-form-card {
+        background-color: #FFFFFF;
+        border: 2px solid var(--navy);
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: var(--shadow-lg);
+        position: relative;
+        z-index: 5;
+      }
+
+      .booking-form-card h3 {
+        font-size: 24px;
+        font-weight: 800;
+        color: var(--navy);
+        margin-bottom: 8px;
+        letter-spacing: -0.5px;
+      }
+
+      .booking-form-card p {
+        font-size: 13px;
+        color: var(--text-gray);
+        margin-bottom: 28px;
+      }
+
+      .form-group-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        margin-bottom: 18px;
+      }
+
+      .form-field {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-bottom: 18px;
+      }
+
+      .form-field.no-margin {
+        margin-bottom: 0px;
+      }
+
+      .form-label {
+        font-size: 11px;
+        font-weight: 800;
+        color: var(--navy);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .form-input, .form-select, .form-textarea {
+        background-color: var(--primary-bg);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 14px 16px;
+        font-size: 14px;
+        color: var(--navy);
+        font-weight: 500;
+        width: 100%;
+        transition: var(--transition);
+      }
+
+      .form-input::placeholder, .form-textarea::placeholder {
+        color: var(--text-light);
+      }
+
+      .form-input:focus, .form-select:focus, .form-textarea:focus {
+        border-color: var(--accent-blue);
+        background-color: #FFFFFF;
+        box-shadow: 0 0 0 4px rgba(52, 116, 242, 0.1);
+      }
+
+      .form-textarea {
+        resize: none;
+        height: 100px;
+      }
+
+      .booking-action-btn {
+        width: 100%;
+        padding: 16px 20px;
+        border-radius: 10px;
+        font-size: 12px;
+        font-weight: 800;
+        color: #FFFFFF;
+        background-color: #25D366; /* WhatsApp Green */
+        border: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        transition: var(--transition);
+        margin-top: 10px;
+        box-shadow: 0 4px 14px rgba(37, 211, 102, 0.25);
+      }
+
+      .booking-action-btn:hover {
+        background-color: #1ebd5d;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+      }
+
+      .booking-action-btn svg {
+        fill: currentColor;
+        transition: var(--transition);
+      }
+
+      .booking-warning-msg {
+        color: #D32F2F;
+        font-size: 12px;
+        font-weight: 700;
+        margin-top: 12px;
+        display: none;
+        text-align: center;
+        background-color: #FFEBEE;
+        padding: 8px 12px;
+        border-radius: 8px;
+        border: 1px solid #FFCDD2;
+      }
+
+      @media (max-width: 968px) {
+        .booking-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .booking-info-block h2 {
+          font-size: 32px;
+        }
+        .booking-form-card {
+          padding: 24px;
+        }
+        .form-group-grid {
+          grid-template-columns: 1fr;
+          gap: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- SECTION 1: NAVBAR -->
+    <header id="navbar">
+      <a href="#home" class="logo">
+        <div class="logo-text">Vighnaharta<span>.</span></div>
+      </a>
+
+      <!-- Center navigation capsule desktop links -->
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About Doctor</a>
+        <a href="#why-us" class="nav-link">Why Choose Us</a>
+        <a href="#appointment" class="nav-link">Book Appointment</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+      </nav>
+
+      <!-- Right telephone contact element -->
+      <div class="navbar-right">
+        <div class="phone-block">
+          <span class="phone-label">Direct WhatsApp</span>
+          <span class="phone-num">94059 73399</span>
+        </div>
+        <a href="https://wa.me/919405973399?text=Hello%20Dr.%20Diya%2C%20I%20would%20like%20to%20book%20a%20painless%20dental%20appointment%20at%20Vighnaharta%20Advanced%20Dental%20Care%20Jalna." target="_blank" class="phone-icon-btn" aria-label="WhatsApp Chat" style="background-color: #25D366; border-color: #25D366; color: white;">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M12.031 2C6.48 2 2 6.48 2 12.03c0 1.95.56 3.77 1.54 5.31L2 22l4.83-1.49c1.47.8 3.14 1.25 4.9 1.25 5.55 0 10.03-4.48 10.03-10.03v-.04C21.73 6.48 17.38 2 12.031 2zm0 18.25c-1.74 0-3.41-.49-4.85-1.41l-.35-.22-2.87.89.9-2.79-.24-.39c-.98-1.56-1.5-3.37-1.5-5.26 0-5.14 4.19-9.33 9.33-9.33 5.12 0 9.29 4.17 9.33 9.29.04 5.15-4.14 9.35-9.25 9.35-.02.01-.04.01-.05.01zm5.11-6.95c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.27-.69.87-.85 1.05-.15.18-.31.2-.59.06-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.68-1.56-1.96-.15-.28-.02-.43.12-.57.13-.13.28-.33.43-.49.14-.16.2-.28.29-.46.09-.18.05-.33-.02-.47-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.45-.62-.46-.16 0-.35-.01-.54-.01-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.39 0 1.41 1.03 2.78 1.17 2.97.14.19 2.03 3.1 4.92 4.35.69.3 1.22.48 1.64.61.69.22 1.32.19 1.82.11.56-.08 1.64-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.06-.11-.23-.18-.51-.32z"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+
+    <!-- SECTION 2: HERO SECTION -->
+    <section id="home">
+      <!-- Absolute subtle decoration signature -->
+      <div class="absolute-hero-titles">
+        <span class="absolute-subtitle-decor">Painless Aesthetics</span>
+        <div class="absolute-back-title">Perfect Smile</div>
+      </div>
+
+      <div class="section-container">
+        <!-- Main Prominent Visible Hero Header -->
+        <div class="hero-title-block reveal">
+          <span class="hero-supertitle">Painless Modern Aesthetics</span>
+          <h1 class="hero-title">Perfect Smile Design</h1>
+        </div>
+
+        <div class="hero-grid">
+          
+          <!-- Column Left -->
+          <div class="hero-left-col reveal">
+            <!-- Tilted pacient story card -->
+            <div class="tilted-polaroid-left">
+              <img src="src/assets/images/regenerated_image_1781250776923.jpg" alt="Smiling Clinical Patient" referrerpolicy="no-referrer" />
+            </div>
+
+            <!-- Content block & CTA -->
+            <div class="hero-text-block">
+              <p class="hero-desc">
+                Experience world-class painless dental care directed by Jalna's leading specialities. Protecting your health with gentle clinical masterwork.
+              </p>
+              <div style="display: flex; gap: 12px; flex-wrap: wrap; width: 100%;">
+                <a href="https://wa.me/919405973399?text=Hello%20Dr.%20Diya%2C%20I%20would%20like%20to%20book%20a%20painless%20dental%20appointment%20at%20Vighnaharta%20Advanced%20Dental%20Care%20Jalna." target="_blank" class="btn-peach-warm" style="background-color: #25D366; color: white; display: inline-flex; align-items: center; justify-content: center;">WhatsApp Booking ➔</a>
+                <a href="tel:9405973399" class="btn-blue-outline" style="padding: 16px 24px; border-radius: 10px; font-weight: 800; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; text-transform: uppercase; border: 2px solid var(--navy); color: var(--navy);">Call Direct</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column Center (Peak showcase) -->
+          <div class="hero-center-col reveal">
+            <div class="doctor-circle-container">
+              <!-- Floating dashed curve text play badge -->
+              <div class="floating-video-badge" onclick="window.open('https://maps.google.com/?q=Vighnaharta+Advanced+Dental+Care+Jalna', '_blank')">
+                <svg viewBox="0 0 100 100">
+                  <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none" />
+                  <text font-size="7.5" font-weight="800" fill="#0F1E36" letter-spacing="2.5">
+                    <textPath href="#circlePath">
+                      • VIGHNAHARTA DENTAL CARE JALNA •
+                    </textPath>
+                  </text>
+                </svg>
+                <div class="video-center-play">
+                  <span>📍</span>
+                </div>
+              </div>
+
+              <!-- Main Surgeon cropped breaking the bounds of circle -->
+              <img src="src/assets/images/regenerated_image_1781250768729.png" alt="Dr. Diya, Dental Surgeon" referrerpolicy="no-referrer" />
+            </div>
+          </div>
+
+          <!-- Column Right -->
+          <div class="hero-right-col reveal">
+            <!-- Degrees Card -->
+            <div class="degrees-badge">
+              <span class="degrees-title">Directing Surgeon</span>
+              <span class="degrees-desc">Dr. Diya | MDS Qualified Specialist</span>
+              <span class="degree-years">8+ Years Exp</span>
+            </div>
+
+            <!-- Tilted exam closeup card -->
+            <div class="tilted-polaroid-right">
+              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400&q=80" alt="Clinical Precision Tooth Check" referrerpolicy="no-referrer" />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 3: STRIP STATS BAR -->
+    <section id="stats-bar">
+      <div class="section-container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <p class="stat-number" data-target="2000" data-suffix="+">0</p>
+            <p class="stat-label">Happy Patients</p>
+          </div>
+          <div class="stat-item reveal delay-100">
+            <p class="stat-number" data-target="8" data-suffix="+">0</p>
+            <p class="stat-label">Years Experience</p>
+          </div>
+          <div class="stat-item reveal delay-200">
+            <p class="stat-number" data-target="5" data-suffix="★">0</p>
+            <p class="stat-label">Google Rated</p>
+          </div>
+          <div class="stat-item reveal delay-300">
+            <p class="stat-number" data-target="100" data-suffix="%">0</p>
+            <p class="stat-label">Painless rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 4: ASYMMETRICAL SERVICES FLOW -->
+    <section id="services">
+      <div class="section-container">
+        
+        <div class="services-flow-header reveal">
+          <div class="services-header-left">
+            <span class="services-super">Services portfolio</span>
+            <h2 class="services-title">Amazing feel about oral physical aesthetics.</h2>
+          </div>
+          <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+            <a href="https://wa.me/919405973399?text=Hello%20Dr.%20Diya%2C%20I%20would%20like%20to%20book%20a%20painless%20dental%20appointment%20at%20Vighnaharta%20Advanced%20Dental%20Care%20Jalna." target="_blank" class="btn-peach-warm" style="background-color: #25D366; color: white; padding: 12px 24px;">WhatsApp Booking ➔</a>
+            <a href="tel:9405973399" class="view-all-link">Call Direct</a>
+          </div>
+        </div>
+
+        <div class="services-asym-grid">
+          
+          <!-- Column 1 (Normal) -->
+          <div class="service-column">
+            
+            <!-- Card 1: Oral Surgery -->
+            <div class="service-asym-card reveal">
+              <div class="card-image-wrap">
+                <span class="slide-num-tracker">01/04</span>
+                <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600&q=80" alt="Oral Surgery Clinic Procedure" referrerpolicy="no-referrer" />
+              </div>
+              <div class="service-card-body">
+                <h3 class="service-card-title">Oral Micro Surgery</h3>
+                <p class="service-card-desc">Advanced minor clinical surgeries, third-molar extractions, laser therapy and precision incisions handled gently under absolute safety parameters.</p>
+              </div>
+            </div>
+
+            <!-- Card 2: Tooth Whitening -->
+            <div class="service-asym-card reveal delay-100">
+              <div class="card-image-wrap">
+                <span class="slide-num-tracker">02/04</span>
+                <img src="src/assets/images/regenerated_image_1781251414021.jpg" alt="Tooth Whitening Treatment" referrerpolicy="no-referrer" />
+              </div>
+              <div class="service-card-body">
+                <h3 class="service-card-title">Power Teeth Whitening</h3>
+                <p class="service-card-desc">Advanced clinical shade grading, gentle laser scaling, spot stain removal, and personalized whitening kits for instant sparkling radiance.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Column 2 (Asymmetrically Moved/Shifted down for elegant slide pattern) -->
+          <div class="service-column column-shifted">
+            
+            <!-- Card 3: Orthodontic Braces -->
+            <div class="service-asym-card reveal">
+              <div class="card-image-wrap">
+                <span class="slide-num-tracker">03/04</span>
+                <img src="src/assets/images/regenerated_image_1781250778350.jpg" alt="Orthodontic Braces Alignment" referrerpolicy="no-referrer" />
+              </div>
+              <div class="service-card-body">
+                <h3 class="service-card-title">Orthodontic Aligners & Braces</h3>
+                <p class="service-card-desc">Pristine straightening layouts, invisible aligner sets, dental tracking systems, and comfortable metal or ceramic braces to resolve spacing.</p>
+              </div>
+            </div>
+
+            <!-- Card 4: Cosmetic Retainers -->
+            <div class="service-asym-card reveal delay-100">
+              <div class="card-image-wrap">
+                <span class="slide-num-tracker">04/04</span>
+                <img src="src/assets/images/regenerated_image_1781251415301.jpg" alt="Cosmetic retainers and checkup" referrerpolicy="no-referrer" />
+              </div>
+              <div class="service-card-body">
+                <h3 class="service-card-title">Cosmetic Dentistry / Crowns</h3>
+                <p class="service-card-desc">Reshaping modules, zero-metal zirconia crown fittings, custom thin laminates, and total smile reconstructions customized for natural results.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- All Specialized Treatments Tag Cloud -->
+        <div class="all-services-tagcloud reveal">
+          <span class="services-super" style="color: var(--accent-blue);">Comprehensive Oral Solutions</span>
+          <h3 style="font-size: 32px; font-weight: 800; color: var(--navy); margin-bottom: 24px; letter-spacing: -0.5px;">All Specialized Care & Treatments</h3>
+          <p style="font-size: 14px; color: var(--text-gray); margin-bottom: 36px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
+            We offer an exhaustive scope of state-of-the-art procedures at Vighnaharta Advanced Dental Care to treat any pediatric, adult, or cosmetic requirements gently.
+          </p>
+          <div class="services-tags-container">
+            <span class="service-tag">Teeth Whitening</span>
+            <span class="service-tag">Bonding</span>
+            <span class="service-tag">Check-ups</span>
+            <span class="service-tag">Cosmetic Procedures</span>
+            <span class="service-tag">Dental Implants</span>
+            <span class="service-tag">Dentures & Bridges</span>
+            <span class="service-tag">Emergency Care</span>
+            <span class="service-tag">Extractions</span>
+            <span class="service-tag">Fillings and Sealants</span>
+            <span class="service-tag">Laser Dentistry</span>
+            <span class="service-tag">Mouth Guards</span>
+            <span class="service-tag">Online Dentist Booking</span>
+            <span class="service-tag">Oral Surgery</span>
+            <span class="service-tag">Paediatrics</span>
+            <span class="service-tag">Root Canals</span>
+            <span class="service-tag">Teeth Cleaning</span>
+            <span class="service-tag">Teeth Reshaping</span>
+            <span class="service-tag">Veneers & Crowns</span>
+            <span class="service-tag">X-Ray</span>
+            <span class="service-tag">Braces</span>
+            <span class="service-tag">Geriatrics</span>
+            <span class="service-tag">Neonatal Care</span>
+            <span class="service-tag">Natal Care</span>
+            <span class="service-tag">Gums Treatment</span>
+            <span class="service-tag">Children Teeth Treatment</span>
+            <span class="service-tag">Kids Dental Care</span>
+            <span class="service-tag">Painless Dental Treatment</span>
+            <span class="service-tag">Root Canal Treatment</span>
+            <span class="service-tag">Jaw Pain Treatment</span>
+            <span class="service-tag">Aligners</span>
+            <span class="service-tag">Best Dentist in Jalna</span>
+            <span class="service-tag">Spacing Correction</span>
+            <span class="service-tag">Laminates and Veneers</span>
+            <span class="service-tag">Fixed Teeth</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SECTION 5: "THE DOWNTOWN DENTIST" CLINICAL SPOTLIGHT -->
+    <section id="about">
+      <div class="section-container">
+        <div class="about-split">
+          
+          <!-- Left capsule frame of portrait -->
+          <div class="about-left-image-card reveal">
+            <div class="pill-doctor-frame">
+              <img src="src/assets/images/regenerated_image_1781340456111.jpg" alt="Dr. Diya Clinic Scrubs Portrait" referrerpolicy="no-referrer" />
+            </div>
+            <!-- Absolute bubble info tag on frame border -->
+            <div class="doctor-floating-tag">
+              <span class="floating-tag-navy">Dr. Diya</span>
+              <span class="floating-tag-sub">Dental Surgeon (MDS)</span>
+            </div>
+          </div>
+
+          <!-- Right core statement blocks -->
+          <div class="about-right-statement reveal delay-100">
+            <span class="statement-label">Primary Philosophy</span>
+            <h2 class="statement-h2">
+              The downtown dentist, where my patient's comfort and well-being are my absolute top priority!
+            </h2>
+
+            <div class="statement-details">
+              <!-- Item 1 -->
+              <div class="statement-row">
+                <div class="statement-stat">2K+</div>
+                <div class="statement-text">Completed micro-procedures including single-visit laser root canals and cosmetic smile designs.</div>
+              </div>
+              <!-- Item 2 -->
+              <div class="statement-row">
+                <div class="statement-stat">400+</div>
+                <div class="statement-text">Certified clear aligners engineered and deployed to restore flawless, confident patient bites.</div>
+              </div>
+              <!-- Item 3 -->
+              <div class="statement-row">
+                <div class="statement-stat">100%</div>
+                <div class="statement-text">Care parameters designed around comfortable, safe pain management for adults and pediatric visits.</div>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+              <a href="https://wa.me/919405973399?text=Hello%20Dr.%20Diya%2C%20I%20would%20like%20to%20consult%20about%20a%20painless%20dental%20treatment%20at%20Vighnaharta%20Advanced%20Dental%20Care%20Jalna." target="_blank" class="btn-peach-warm" style="background-color: #25D366; color: white; display: inline-flex; align-items: center; justify-content: center;">WhatsApp Consultation ➔</a>
+              <a href="tel:9405973399" class="btn-blue-outline" style="border: 2px solid var(--navy); color: var(--navy); padding: 16px 36px; border-radius: 10px; font-weight: 800; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; text-transform: uppercase;">Direct Call</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 6: WHY CHOOSE US & TREATMENTS -->
+    <section id="why-us">
+      <div class="section-container">
+        <div class="why-split">
+          
+          <!-- Left listing checklist -->
+          <div class="why-left-content reveal">
+            <h2>Why Take My Dental Service</h2>
+            
+            <div class="why-checklist">
+              <!-- Feature 1 -->
+              <div class="why-checklist-item">
+                <div class="checkmark-circle">✓</div>
+                <div class="checklist-text-wrap">
+                  <span class="checklist-title">Integrated Painless Systems</span>
+                  <span class="checklist-desc">Micro-needles and modern sedatives matched with comforting clinical guidance to reassure teeth treatment.</span>
+                </div>
+              </div>
+              <!-- Feature 2 -->
+              <div class="why-checklist-item">
+                <div class="checkmark-circle">✓</div>
+                <div class="checklist-text-wrap">
+                  <span class="checklist-title">Ultra Modern Laser Equipment</span>
+                  <span class="checklist-desc">Computer-guided diagnostic machines and laser sterilization to achieve high treatment recovery speed.</span>
+                </div>
+              </div>
+              <!-- Feature 3 -->
+              <div class="why-checklist-item">
+                <div class="checkmark-circle">✓</div>
+                <div class="checklist-text-wrap">
+                  <span class="checklist-title">MDS Certified Expert Surgeon</span>
+                  <span class="checklist-desc">Continuously trained in dental advancements, providing customized treatments with elite expertise.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right beautiful treatment workspace representation -->
+          <div class="why-right-image reveal delay-100">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1000&q=80" alt="Modern white dental office chair workspace" referrerpolicy="no-referrer" />
+            <!-- Floating patients count -->
+            <div class="why-floating-feedback-card">
+              <div class="why-avatar-group">
+                <div class="why-avatar">P</div>
+                <div class="why-avatar" style="background-color: var(--accent-blue);">S</div>
+                <div class="why-avatar" style="background-color: var(--navy)">+</div>
+              </div>
+              <span class="why-feedback-txt">Rated Best Painless Care by 2,000+ local patients</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 7: GREAT TREATMENT BANNER -->
+    <section id="banner-smile">
+      <div class="section-container">
+        <div class="banner-heading-block reveal">
+          <h2>Great treatment always gives excellent real world outcomes.</h2>
+        </div>
+        <div class="banner-image-container reveal delay-100">
+          <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=1200&q=80" alt="Beautiful closeup family white smile visual" referrerpolicy="no-referrer" />
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 7.5: INTERACTIVE WHATSAPP APPOINTMENT WIZARD -->
+    <section id="appointment">
+      <div class="section-container">
+        <div class="booking-grid">
+          
+          <!-- Column Left: Informative Content -->
+          <div class="booking-info-block reveal">
+            <span class="services-super" style="color: var(--accent-blue);">Direct Doctor Scheduling</span>
+            <h2>Book Your Painless Care Session</h2>
+            <p>
+              Fill out this quick form with your preferred service and date. Once finalized, our system will generate a direct, prefilled WhatsApp request to secure your appointment seamlessly.
+            </p>
+            
+            <div class="booking-highlights">
+              <!-- Detail 1 -->
+              <div class="booking-highlight-item">
+                <div class="booking-highlight-icon">✓</div>
+                <div class="booking-highlight-text">
+                  <h4>No Booking Fee</h4>
+                  <p>Absolutely transparent consultation routing with zero hidden transaction commissions.</p>
+                </div>
+              </div>
+              <!-- Detail 2 -->
+              <div class="booking-highlight-item">
+                <div class="booking-highlight-icon">✓</div>
+                <div class="booking-highlight-text">
+                  <h4>Fast Custom Reply</h4>
+                  <p>Dr. Diya or our priority care desk personally replies to verify your desired time slot.</p>
+                </div>
+              </div>
+              <!-- Detail 3 -->
+              <div class="booking-highlight-item">
+                <div class="booking-highlight-icon">✓</div>
+                <div class="booking-highlight-text">
+                  <h4>Painless Reassurance</h4>
+                  <p>Need custom sedation parameters? Simply leave a request note in the form details.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Column Right: The Styled Interactive Form -->
+          <div class="booking-form-card reveal delay-100">
+            <h3>Schedule Slot</h3>
+            <p>Ready to secure your visit? Input details below.</p>
+            
+            <form id="appointment-form" onsubmit="submitAppointmentForm(event)">
+              <div class="form-field">
+                <label class="form-label">Full Name *</label>
+                <input type="text" id="book-name" class="form-input" placeholder="e.g. Rahul Patil" required />
+              </div>
+
+              <div class="form-group-grid">
+                <div class="form-field no-margin">
+                  <label class="form-label">Phone Number *</label>
+                  <input type="tel" id="book-phone" class="form-input" placeholder="e.g. 9876543210" required />
+                </div>
+                <div class="form-field no-margin">
+                  <label class="form-label">Select Service *</label>
+                  <select id="book-service" class="form-select" required>
+                    <option value="Painless Dental Treatment">Painless Treatment</option>
+                    <option value="Advanced Aligners & Braces">Aligners & Braces</option>
+                    <option value="Dental Implants & Fixed Teeth">Implants & Fixed Teeth</option>
+                    <option value="Power Teeth Whitening">Teeth Whitening</option>
+                    <option value="Expert Root Canal Therapy">Root Canal</option>
+                    <option value="Cosmetic Dentistry / Crowns">Cosmetic Dentistry</option>
+                    <option value="Pediatric/Kids Dental Care">Kids Dental Care</option>
+                    <option value="Comprehensive Scaling & Check-up">Full Scaling & Check-up</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group-grid">
+                <div class="form-field no-margin">
+                  <label class="form-label">Preferred Date *</label>
+                  <input type="date" id="book-date" class="form-input" required />
+                </div>
+                <div class="form-field no-margin">
+                  <label class="form-label">Time Slot *</label>
+                  <select id="book-time" class="form-select" required>
+                    <option value="Morning Session (9:00 AM - 12:00 PM)">Morning Slots</option>
+                    <option value="Afternoon Session (1:00 PM - 4:00 PM)">Afternoon Slots</option>
+                    <option value="Evening Session (4:00 PM - 8:00 PM)">Evening Slots</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field" style="margin-top: 18px;">
+                <label class="form-label">Special requests / note</label>
+                <textarea id="book-note" class="form-textarea" placeholder="Describe any dental concern, tooth pain, or sedation request..."></textarea>
+              </div>
+
+              <button type="submit" class="booking-action-btn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path d="M12.031 2C6.48 2 2 6.48 2 12.03c0 1.95.56 3.77 1.54 5.31L2 22l4.83-1.49c1.47.8 3.14 1.25 4.9 1.25 5.55 0 10.03-4.48 10.03-10.03v-.04C21.73 6.48 17.38 2 12.031 2zm0 18.25c-1.74 0-3.41-.49-4.85-1.41l-.35-.22-2.87.89.9-2.79-.24-.39c-.98-1.56-1.5-3.37-1.5-5.26 0-5.14 4.19-9.33 9.33-9.33 5.12 0 9.29 4.17 9.33 9.29.04 5.15-4.14 9.35-9.25 9.35-.02.01-.04.01-.05.01zm5.11-6.95c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.27-.69.87-.85 1.05-.15.18-.31.2-.59.06-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.68-1.56-1.96-.15-.28-.02-.43.12-.57.13-.13.28-.33.43-.49.14-.16.2-.28.29-.46.09-.18.05-.33-.02-.47-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.45-.62-.46-.16 0-.35-.01-.54-.01-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.39 0 1.41 1.03 2.78 1.17 2.97.14.19 2.03 3.1 4.92 4.35.69.3 1.22.48 1.64.61.69.22 1.32.19 1.82.11.56-.08 1.64-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.06-.11-.23-.18-.51-.32z"/>
+                </svg>
+                Confirm via WhatsApp
+              </button>
+              
+              <div id="booking-warning" class="booking-warning-msg"></div>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 8: CUSTOMER TESTIMONIAL CITATIONS -->
+    <section id="reviews">
+      <div class="section-container">
+        
+        <div class="reviews-centered-header reveal">
+          <span class="services-super">Patient Stories</span>
+          <h2>Client Feedback</h2>
+        </div>
+
+        <div class="citation-grid">
+          
+          <!-- Feedback 1 -->
+          <div class="citation-card reveal">
+            <!-- Large decorative citation quotes SVG -->
+            <svg class="quote-svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.192 15.757c0-.29-.017-.57-.051-.837-.034-.268-.09-.526-.168-.773a3.52 3.52 0 0 0-.324-.725 3.328 3.328 0 0 0-.52-.663 3.313 3.313 0 0 0-.756-.549c-.29-.153-.615-.229-.974-.229-.39 0-.723-.075-1.002-.224a1.69 1.69 0 0 1-.689-.606c-.167-.257-.25-.56-.25-.91 0-.363.072-.693.217-.99s.347-.552.606-.765c.26-.213.565-.378.916-.496.35-.117.72-.176 1.107-.176.358 0 .698-.052 1.02-.158.323-.105.617-.26.883-.465s.484-.462.656-.773.258-.676.258-1.094c0-.368-.088-.707-.263-1.018a2.38 2.38 0 0 0-.714-.775 3.197 3.197 0 0 0-1.066-.465c-.412-.095-.845-.143-1.298-.143-.882 0-1.685.155-2.408.466a5.556 5.556 0 0 0-1.897 1.258 5.438 5.438 0 0 0-1.242 1.891c-.292.744-.438 1.545-.438 2.404 0 1.282.257 2.368.772 3.258.514.89 1.19 1.58 2.025 2.072.836.491 1.77.737 2.802.737.581 0 1.096.095 1.546.286.45.19.822.456 1.118.797.295.342.51.745.644 1.21.134.464.201.966.201 1.507 0 .525-.067 1.013-.201 1.464-.134.45-.349.839-.644 1.164a2.763 2.763 0 0 1-1.118.736c-.45.2.965.297 1.546.297.893 0 1.666-.23 2.316-.69a4.832 4.832 0 0 0 1.524-1.826 5.378 5.378 0 0 0 .513-2.314zm8.808 0c0-.29-.017-.57-.051-.837-.034-.268-.09-.526-.168-.773a3.52 3.52 0 0 0-.324-.725 3.328 3.328 0 0 0-.52-.663 3.313 3.313 0 0 0-.756-.549c-.29-.153-.615-.229-.974-.229-.392 0-.726-.075-1.002-.224a1.69 1.69 0 0 1-.689-.606c-.167-.257-.25-.56-.25-.91 0-.363.072-.693.217-.99s.347-.552.606-.765c.26-.213.565-.378.916-.496.35-.117.72-.176 1.107-.176.358 0 .698-.052 1.02-.158.323-.105.617-.26.883-.465s.484-.462.656-.773.258-.676.258-1.094c0-.368-.088-.707-.263-1.018a2.38 2.38 0 0 0-.714-.775 3.197 3.197 0 0 0-1.066-.465c-.412-.095-.845-.143-1.298-.143-.883 0-1.687.155-2.41.466a5.556 5.556 0 0 0-1.897 1.258 5.438 5.438 0 0 0-1.242 1.891c-.292.744-.438 1.545-.438 2.404 0 1.282.257 2.368.772 3.258.514.89 1.19 1.58 2.025 2.072.836.491 1.77.737 2.802.737.581 0 1.096.095 1.546.286.45.19.822.456 1.118.797.295.342.51.745.644 1.21.134.464.201.966.201 1.507 0 .525-.067 1.013-.201 1.464-.134.45-.349.839-.644 1.164a2.763 2.763 0 0 1-1.118.736c-.45.2.965.297 1.546.297.893 0 1.666-.23 2.316-.69a4.832 4.832 0 0 0 1.524-1.826 5.378 5.378 0 0 0 .513-2.314z"/>
+            </svg>
+            <p class="review-quote">
+              "Experienced doctors, well-equipped clinic staff are also very nice. Overall, all the services are excellent. If everyone stops by, even their patients, they will definitely get good service."
+            </p>
+            <div class="review-divider"></div>
+            <div class="citation-footer">
+              <div class="citation-avatar" style="background-color: var(--accent-blue);">P</div>
+              <div class="citation-meta">
+                <h4>Pratik Kolkar Patil</h4>
+                <span>Google Review</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feedback 2 -->
+          <div class="citation-card reveal delay-100">
+            <svg class="quote-svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.192 15.757c0-.29-.017-.57-.051-.837-.034-.268-.09-.526-.168-.773a3.52 3.52 0 0 0-.324-.725 3.328 3.328 0 0 0-.52-.663 3.313 3.313 0 0 0-.756-.549c-.29-.153-.615-.229-.974-.229-.39 0-.723-.075-1.002-.224a1.69 1.69 0 0 1-.689-.606c-.167-.257-.25-.56-.25-.91 0-.363.072-.693.217-.99s.347-.552.606-.765c.26-.213.565-.378.916-.496.35-.117.72-.176 1.107-.176.358 0 .698-.052 1.02-.158.323-.105.617-.26.883-.465s.484-.462.656-.773.258-.676.258-1.094c0-.368-.088-.707-.263-1.018a2.38 2.38 0 0 0-.714-.775 3.197 3.197 0 0 0-1.066-.465c-.412-.095-.845-.143-1.298-.143-.882 0-1.685.155-2.408.466a5.556 5.556 0 0 0-1.897 1.258 5.438 5.438 0 0 0-1.242 1.891c-.292.744-.438 1.545-.438 2.404 0 1.282.257 2.368.772 3.258.514.89 1.19 1.58 2.025 2.072.836.491 1.77.737 2.802.737.581 0 1.096.095 1.546.286.45.19.822.456 1.118.797.295.342.51.745.644 1.21.134.464.201.966.201 1.507 0 .525-.067 1.013-.201 1.464-.134.45-.349.839-.644 1.164a2.763 2.763 0 0 1-1.118.736c-.45.2.965.297 1.546.297.893 0 1.666-.23 2.316-.69a4.832 4.832 0 0 0 1.524-1.826 5.378 5.378 0 0 0 .513-2.314zm8.808 0c0-.29-.017-.57-.051-.837-.034-.268-.09-.526-.168-.773a3.52 3.52 0 0 0-.324-.725 3.328 3.328 0 0 0-.52-.663 3.313 3.313 0 0 0-.756-.549c-.29-.153-.615-.229-.974-.229-.392 0-.726-.075-1.002-.224a1.69 1.69 0 0 1-.689-.606c-.167-.257-.25-.56-.25-.91 0-.363.072-.693.217-.99s.347-.552.606-.765c.26-.213.565-.378.916-.496.35-.117.72-.176 1.107-.176.358 0 .698-.052 1.02-.158.323-.105.617-.26.883-.465s.484-.462.656-.773.258-.676.258-1.094c0-.368-.088-.707-.263-1.018a2.38 2.38 0 0 0-.714-.775 3.197 3.197 0 0 0-1.066-.465c-.412-.095-.845-.143-1.298-.143-.883 0-1.687.155-2.41.466a5.556 5.556 0 0 0-1.897 1.258 5.438 5.438 0 0 0-1.242 1.891c-.292.744-.438 1.545-.438 2.404 0 1.282.257 2.368.772 3.258.514.89 1.19 1.58 2.025 2.072.836.491 1.77.737 2.802.737.581 0 1.096.095 1.546.286.45.19.822.456 1.118.797.295.342.51.745.644 1.21.134.464.201.966.201 1.507 0 .525-.067 1.013-.201 1.464-.134.45-.349.839-.644 1.164a2.763 2.763 0 0 1-1.118.736c-.45.2.965.297 1.546.297.893 0 1.666-.23 2.316-.69a4.832 4.832 0 0 0 1.524-1.826 5.378 5.378 0 0 0 .513-2.314z"/>
+            </svg>
+            <p class="review-quote">
+              "Very professional and caring team. Treatment was smooth and completely painless. Best dental clinic in Jalna by far!"
+            </p>
+            <div class="review-divider"></div>
+            <div class="citation-footer">
+              <div class="citation-avatar" style="background-color: var(--navy)">S</div>
+              <div class="citation-meta">
+                <h4>Saurabh Padghan</h4>
+                <span>Google Review</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feedback 3 -->
+          <div class="citation-card reveal delay-200">
+            <svg class="quote-svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M11.192 15.757c0-.29-.017-.57-.051-.837-.034-.268-.09-.526-.168-.773a3.52 3.52 0 0 0-.324-.725 3.328 3.328 0 0 0-.52-.663 3.313 3.313 0 0 0-.756-.549c-.29-.153-.615-.229-.974-.229-.39 0-.723-.075-1.002-.224a1.69 1.69 0 0 1-.689-.606c-.167-.257-.25-.56-.25-.91 0-.363.072-.693.217-.99s.347-.552.606-.765c.26-.213.565-.378.916-.496.35-.117.72-.176 1.107-.176.358 0 .698-.052 1.02-.158.323-.105.617-.26.883-.465s.484-.462.656-.773.258-.676.258-1.094c0-.368-.088-.707-.263-1.018a2.38 2.38 0 0 0-.714-.775 3.197 3.197 0 0 0-1.066-.465c-.412-.095-.845-.143-1.298-.143-.882 0-1.685.155-2.408.466a5.556 5.556 0 0 0-1.897 1.258 5.438 5.438 0 0 0-1.242 1.891c-.292.744-.438 1.545-.438 2.404 0 1.282.257 2.368.772 3.258.514.89 1.19 1.58 2.025 2.072.836.491 1.77.737 2.802.737.581 0 1.096.095 1.546.286.45.19.822.456 1.118.797.295.342.51.745.644 1.21.134.464.201.966.201 1.507 0 .525-.067 1.013-.201 1.464-.134.45-.349.839-.644 1.164a2.763 2.763 0 0 1-1.118.736c-.45.2.965.297 1.546.297.893 0 1.666-.23 2.316-.69a4.832 4.832 0 0 0 1.524-1.826 5.378 5.378 0 0 0 .513-2.314zm8.808 0c0-.29-.017-.57-.051-.837-.034-.268-.09-.526-.168-.773a3.52 3.52 0 0 0-.324-.725 3.328 3.328 0 0 0-.52-.663 3.313 3.313 0 0 0-.756-.549c-.29-.153-.615-.229-.974-.229-.392 0-.726-.075-1.002-.224a1.69 1.69 0 0 1-.689-.606c-.167-.257-.25-.56-.25-.91 0-.363.072-.693.217-.99s.347-.552.606-.765c.26-.213.565-.378.916-.496.35-.117.72-.176 1.107-.176.358 0 .698-.052 1.02-.158.323-.105.617-.26.883-.465s.484-.462.656-.773.258-.676.258-1.094c0-.368-.088-.707-.263-1.018a2.38 2.38 0 0 0-.714-.775 3.197 3.197 0 0 0-1.066-.465c-.412-.095-.845-.143-1.298-.143-.883 0-1.687.155-2.41.466a5.556 5.556 0 0 0-1.897 1.258 5.438 5.438 0 0 0-1.242 1.891c-.292.744-.438 1.545-.438 2.404 0 1.282.257 2.368.772 3.258.514.89 1.19 1.58 2.025 2.072.836.491 1.77.737 2.802.737.581 0 1.096.095 1.546.286.45.19.822.456 1.118.797.295.342.51.745.644 1.21.134.464.201.966.201 1.507 0 .525-.067 1.013-.201 1.464-.134.45-.349.839-.644 1.164a2.763 2.763 0 0 1-1.118.736c-.45.2.965.297 1.546.297.893 0 1.666-.23 2.316-.69a4.832 4.832 0 0 0 1.524-1.826 5.378 5.378 0 0 0 .513-2.314z"/>
+            </svg>
+            <p class="review-quote">
+              "Wonderful experience at Vighnaharta Dental Care. Dr. Diya is very knowledgeable and made me feel absolutely comfortable throughout."
+            </p>
+            <div class="review-divider"></div>
+            <div class="citation-footer">
+              <div class="citation-avatar" style="background-color: var(--accent-pink); color: var(--navy);">K</div>
+              <div class="citation-meta">
+                <h4>Kailas Shingne</h4>
+                <span>Google Review</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 9: FOOTER -->
+    <footer id="footer">
+      <!-- "Visit my chamber" Pink banner on top of deep cosmic footer -->
+      <div class="footer-invite-strip">
+        <div class="section-container">
+          <a href="https://wa.me/919405973399?text=Hello%20Dr.%20Diya%2C%20I%20would%20like%20to%20book%20a%20painless%20dental%20appointment%20session%20today." target="_blank" class="footer-invite-strip-link">
+            Visit my chamber. Secure your painless prioritised treatment slot on WhatsApp today.
+            <span>➔</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-main-layout">
+        <div class="section-container">
+          <div class="footer-grid">
+            
+            <!-- Col 1: Brand -->
+            <div class="footer-col">
+              <div class="footer-logo">Vighnaharta<span>.</span></div>
+              <p class="footer-desc">
+                Dedicated painless dental surgeon directed by Dr. Diya, offering world-class aesthetics and laser treatments inside Jalna.
+              </p>
+              <div class="footer-socials">
+                <a href="#" class="social-circle" aria-label="Facebook">f</a>
+                <a href="#" class="social-circle" aria-label="Instagram">ig</a>
+                <a href="https://wa.me/919405973399" class="social-circle" aria-label="WhatsApp">wa</a>
+              </div>
+            </div>
+
+            <!-- Col 2: Locations & Branches -->
+            <div class="footer-col">
+              <h3>Locations</h3>
+              
+              <div style="display:flex; flex-direction:column; gap:20px;">
+                <!-- Location 1 -->
+                <div class="footer-branch-card">
+                  <span class="branch-name">Devalgaon Raja Rd Class</span>
+                  <span class="branch-address">Vivekanand Hospital, 112, Devalgaon Raja Rd, Gyatri Nagar, Jalna, MH 431203</span>
+                  <span class="branch-meta">Primary Chamber</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 3: Hours & Operations -->
+            <div class="footer-col">
+              <h3>Hours</h3>
+              
+              <div style="display:flex; flex-direction:column; gap:20px;">
+                <div class="footer-branch-card">
+                  <span class="branch-name">Clinical Duty Slots</span>
+                  <span class="branch-address">Monday – Saturday:<br />9:00 AM – 8:00 PM<br />Walk-ins accommodated hourly</span>
+                  <span class="branch-meta">Emergency Slots Available</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Bottom Footer copyrights Row -->
+          <div class="footer-bottom-row">
+            <span class="copyright-text">© 2026 Vighnaharta Dental Care. All rights reserved.</span>
+            <span class="footer-credit">Designed for Dr. Diya | Registered Dental Surgeon</span>
+          </div>
+
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/919405973399" target="_blank" class="whatsapp-btn" id="whatsapp-trigger" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24">
+        <path d="M12.031 2C6.48 2 2 6.48 2 12.03c0 1.95.56 3.77 1.54 5.31L2 22l4.83-1.49c1.47.8 3.14 1.25 4.9 1.25 5.55 0 10.03-4.48 10.03-10.03v-.04C21.73 6.48 17.38 2 12.031 2zm0 18.25c-1.74 0-3.41-.49-4.85-1.41l-.35-.22-2.87.89.9-2.79-.24-.39c-.98-1.56-1.5-3.37-1.5-5.26 0-5.14 4.19-9.33 9.33-9.33 5.12 0 9.29 4.17 9.33 9.29.04 5.15-4.14 9.35-9.25 9.35-.02.01-.04.01-.05.01zm5.11-6.95c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.27-.69.87-.85 1.05-.15.18-.31.2-.59.06-.28-.14-1.2-.44-2.28-1.4-.84-.75-1.4-1.68-1.56-1.96-.15-.28-.02-.43.12-.57.13-.13.28-.33.43-.49.14-.16.2-.28.29-.46.09-.18.05-.33-.02-.47-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.45-.62-.46-.16 0-.35-.01-.54-.01-.19 0-.5.07-.76.35-.26.28-1 .98-1 2.39 0 1.41 1.03 2.78 1.17 2.97.14.19 2.03 3.1 4.92 4.35.69.3 1.22.48 1.64.61.69.22 1.32.19 1.82.11.56-.08 1.64-.67 1.88-1.32.23-.65.23-1.2.16-1.32-.06-.11-.23-.18-.51-.32z"/>
+      </svg>
+    </a>
+
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <div class="back-to-top" id="scroll-top-btn" onclick="scrollToTop()" title="Scroll To Top">↑</div>
+
+
+    <!-- JAVASCRIPT FOR DYNAMIC INTERACTIONS -->
+    <script>
+      /* --- NAVBAR SCROLLSPY & STICKY CONTROLS --- */
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('.nav-menu .nav-link');
+      const navbar = document.getElementById('navbar');
+
+      window.addEventListener('scroll', () => {
+        let current = '';
+        const scrollPos = window.scrollY || pageYOffset;
+        
+        // Sticky scrolled style on scroll
+        if (scrollPos > 40) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+
+        // Active spy highlights
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.clientHeight;
+          if (scrollPos >= (sectionTop - 110)) {
+            current = section.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href').includes(current)) {
+            link.classList.add('active');
+          }
+        });
+
+        // Visible State for Back to Top Button
+        const scrollTopBtn = document.getElementById('scroll-top-btn');
+        if (scrollPos > 300) {
+          scrollTopBtn.classList.add('visible');
+        } else {
+          scrollTopBtn.classList.remove('visible');
+        }
+      });
+
+      /* --- SCROLL TO TOP UTILITY --- */
+      function scrollToTop() {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      }
+
+      /* --- INTERSECTION OBSERVER FOR FADE-IN ANIMATION --- */
+      const revealItems = document.querySelectorAll('.reveal');
+      
+      const config = {
+        root: null, // viewport
+        threshold: 0.1,
+        rootMargin: '0px 0px -40px 0px'
+      };
+
+      const observer = new IntersectionObserver((entries, self) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            
+            // If the intersecting target has counts-up element
+            const statNumbers = entry.target.querySelectorAll('.stat-number');
+            if (statNumbers.length > 0) {
+              statNumbers.forEach(num => {
+                if (num.style.opacity !== '1') {
+                  startCounter(num);
+                }
+              });
+            } else if (entry.target.classList.contains('stat-item')) {
+              startCounter(entry.target.querySelector('.stat-number'));
+            }
+            
+            self.unobserve(entry.target);
+          }
+        });
+      }, config);
+
+      revealItems.forEach(item => {
+        observer.observe(item);
+      });
+
+      /* --- STATS COUNT-UP ENGINE --- */
+      function startCounter(countEl) {
+        if (!countEl || countEl.dataset.counted === "true") return;
+        countEl.dataset.counted = "true";
+        const targetValue = parseInt(countEl.getAttribute('data-target'), 10);
+        const suffix = countEl.getAttribute('data-suffix') || '';
+        let startValue = 0;
+        const duration = 1200; // Counter total speed
+        const stepTime = 15;
+        const totalSteps = duration / stepTime;
+        const incrementalVal = targetValue / totalSteps;
+
+        countEl.style.opacity = '1';
+
+        const timer = setInterval(() => {
+          startValue += incrementalVal;
+          if (startValue >= targetValue) {
+            countEl.textContent = targetValue + suffix;
+            clearInterval(timer);
+          } else {
+            countEl.textContent = Math.floor(startValue) + suffix;
+          }
+        }, stepTime);
+      }
+
+      /* --- APPOINTMENT BOOKING HANDLING --- */
+      document.addEventListener('DOMContentLoaded', () => {
+        // Automatically prefill appointment date input to today's date
+        const dateInput = document.getElementById('book-date');
+        if (dateInput) {
+          const today = new Date().toISOString().split('T')[0];
+          dateInput.min = today;
+          dateInput.value = today;
+        }
+      });
+
+      function submitAppointmentForm(event) {
+        event.preventDefault();
+        const warningEl = document.getElementById('booking-warning');
+        if (warningEl) {
+          warningEl.style.display = 'none';
+        }
+
+        const name = document.getElementById('book-name').value.trim();
+        const phone = document.getElementById('book-phone').value.trim();
+        const service = document.getElementById('book-service').value;
+        const date = document.getElementById('book-date').value;
+        const time = document.getElementById('book-time').value;
+        const note = document.getElementById('book-note').value.trim();
+
+        if (!name || !phone || !date || !time) {
+          if (warningEl) {
+            warningEl.textContent = "Please fill in all required fields marked with *";
+            warningEl.style.display = 'block';
+          }
+          return;
+        }
+
+        const noteText = note ? note : "None";
+        const messageText = `Hello Dr. Diya, I would like to book a painless dental appointment at Vighnaharta Advanced Dental Care Jalna.%0A%0A` +
+          `*My Appointment Details:*%0A` +
+          `• *Patient Name:* ${encodeURIComponent(name)}%0A` +
+          `• *Phone Number:* ${encodeURIComponent(phone)}%0A` +
+          `• *Dental Service:* ${encodeURIComponent(service)}%0A` +
+          `• *Requested Date:* ${encodeURIComponent(date)}%0A` +
+          `• *Preferred Time Slot:* ${encodeURIComponent(time)}%0A` +
+          `• *Special Request / Notes:* ${encodeURIComponent(noteText)}%0A%0A` +
+          `Please confirm if this slot is available or suggest an alternative. Thank you!`;
+
+        const whatsappUrl = `https://wa.me/919405973399?text=${messageText}`;
+        
+        // Creating and triggering dynamic anchor link to guarantee 404/popup blocker immunity under strict sandboxes
+        const helperLink = document.createElement('a');
+        helperLink.href = whatsappUrl;
+        helperLink.target = '_blank';
+        helperLink.rel = 'noopener noreferrer';
+        document.body.appendChild(helperLink);
+        helperLink.click();
+        document.body.removeChild(helperLink);
+      }
+    </script>
+  </body>
+</html>
